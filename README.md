@@ -9,7 +9,7 @@ Take a tape down, turn it over to read the back, and drop it in the player when 
 [![no account, no install](https://img.shields.io/badge/no%20account-no%20install-5c6371)](#how-to-use-it)
 [![uploads: none](https://img.shields.io/badge/uploads-none-5c6371)](#privacy)
 
-**[Open it in your browser](https://adi-debug-source.github.io/snug/)**
+**[Open it in your browser](https://adi-debug-source.github.io/snug/)** · **[Download it](https://github.com/Adi-debug-source/snug/releases/latest/download/Snug.html)**
 
 [How to use it](#how-to-use-it) · [Adding titles](#adding-titles) · [Keeping your list safe](#keeping-your-list-safe) · [Privacy](#privacy) · [Browsers](#browsers) · [Keys](#keys) · [How it works](#how-it-works) · [Licence](#licence)
 
@@ -24,7 +24,7 @@ I made this for myself, and I open it from my Dock. It is a watchlist built as a
 Two ways. Open the live page, or download one file and open it offline.
 
 - **The live page:** https://adi-debug-source.github.io/snug/
-- **Offline:** download `index.html` from the repo and open it in your browser. It is one file, about 1.1 MB, and behaves the same.
+- **Offline:** [download `Snug.html`](https://github.com/Adi-debug-source/snug/releases/latest/download/Snug.html) and open it in your browser. It is one file, about 1.1 MB, and behaves the same.
 
 The list on the live page and the list in a downloaded copy are separate, because each lives in the browser under its own address. To move your titles from one to the other, save them to a file and load them back in (see below).
 
