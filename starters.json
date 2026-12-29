@@ -1,0 +1,14 @@
+[
+ {"title": "A Lighthouse Called Keith", "kind": "film", "year": 2004, "facts": {"by": ["Directed by", "Odile Farrow"], "genre": "Comedy", "length": "1h 34m", "plot": "The council puts the name to a public vote. The keeper takes the result badly, and so does the light."}},
+ {"title": "The Clockmaker Is Late", "kind": "film", "year": 1962, "facts": {"by": ["Directed by", "Anselm Pryce"], "genre": "Mystery", "length": "1h 28m", "plot": "Every clock in town stops at ten past four, and the one man who could mend them has not turned up for work."}},
+ {"title": "Nobody Feeds the Ferryman", "kind": "film", "year": 1978, "facts": {"by": ["Directed by", "Ruta Vane"], "genre": "Horror", "length": "1h 41m", "plot": "Five friends take the last boat across the lake. There is a notice about sandwiches, and they do not read it."}},
+ {"title": "Two Socks in Love", "kind": "film", "year": 1994, "facts": {"by": ["Directed by", "Marguerite Oduya"], "genre": "Romance", "length": "1h 52m", "plot": "They meet at the launderette every Tuesday and never at the same machine."}},
+ {"title": "Wolf on the Night Bus", "kind": "film", "year": 2016, "facts": {"by": ["Directed by", "Tam Hollis"], "genre": "Thriller", "length": "1h 47m", "plot": "He has a ticket. That is what makes it difficult."}},
+ {"title": "The Understudy's Understudy", "kind": "film", "year": 1999, "facts": {"by": ["Directed by", "Cosmo Bright"], "genre": "Drama", "length": "2h 6m", "plot": "She has learnt every part in the play, including the ladder."}},
+ {"title": "Biscuit Squad", "kind": "series", "year": 2012, "facts": {"by": ["Created by", "Penny Lacker"], "genre": "Crime", "length": "3 seasons", "plot": "Four detectives, one tin, and somebody on the inside."}},
+ {"title": "Parking Dispute", "kind": "series", "year": 2021, "facts": {"by": ["Created by", "Idris Mallory"], "genre": "Drama", "length": "1 season", "plot": "It starts with a cone. By episode six there are lawyers."}},
+ {"title": "The Robot Who Kept Bees", "kind": "toon", "year": 2009, "facts": {"by": ["Directed by", "Hana Weatherby"], "genre": "Adventure", "length": "1h 22m", "plot": "Built to lift cars, he finds he would sooner have a hive. The bees need talking round."}},
+ {"title": "Seven Ways to Lose a Kite", "kind": "short", "year": 2018, "facts": {"by": ["Directed by", "Bram Tully"], "genre": "Comedy", "length": "14m", "plot": "The fourth way involves a swan."}},
+ {"title": "The Long and Mostly True History of the Village Fete", "kind": "doc", "year": 1986, "facts": {"by": ["Directed by", "Maud Entwhistle"], "genre": "History", "length": "3h 10m", "plot": "Two hundred years of cakes, grudges and rain, told by the people who were not speaking to each other."}},
+ {"title": "My Cousin's Wedding, Tape 2 of 3", "kind": "other", "year": 1991, "facts": {"genre": "Home video", "length": "58m", "plot": "Nobody knows where tapes 1 and 3 went. Everybody has a theory."}}
+]
